@@ -5,12 +5,8 @@ One new [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-sk
 | Day | Skill | What it fixes |
 |---|---|---|
 | 1 | [tests-that-bite](https://github.com/arfin-parween/tests-that-bite) | Green tests that catch no bugs. Plants realistic bugs and hardens tests until they're caught. |
-| 2 | unslop-code | *coming soon* |
-| 3 | minimal-diff | *coming soon* |
-| 4 | loop-breaker | *coming soon* |
-| 5 | no-phantom-apis | *coming soon* |
-| 6 | dependency-diet | *coming soon* |
-| 7 | honest-done | *coming soon* |
+| 2 | [bill-shock](https://github.com/arfin-parween/bill-shock) | Code that can run up a surprise cloud or AI bill. Puts a ceiling on every paid code path and shows the cost before and after. |
+| 3 | *coming soon* | |
 
 ## Install a skill
 
