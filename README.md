@@ -7,7 +7,8 @@ One new [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-sk
 | 1 | [tests-that-bite](https://github.com/arfin-parween/tests-that-bite) | Green tests that catch no bugs. Plants realistic bugs and hardens tests until they're caught. |
 | 2 | [bill-shock](https://github.com/arfin-parween/bill-shock) | Code that can run up a surprise cloud or AI bill. Puts a ceiling on every paid code path and shows the cost before and after. |
 | 3 | [penny-drift](https://github.com/arfin-parween/penny-drift) | Money code that's off by a cent. Runs 10,000 random orders against an exact reference and fixes the code until zero are wrong. |
-| 4 | *coming soon* | |
+| 4 | [migration-rehearsal](https://github.com/arfin-parween/migration-rehearsal) | Migrations that quietly lose data. Runs them on a copy, compares every row, and tests that the rollback really restores the data. |
+| 5 | *coming soon* | |
 
 ## Install a skill
 
