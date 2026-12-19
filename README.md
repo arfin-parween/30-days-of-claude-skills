@@ -13,7 +13,8 @@ One new [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-sk
 | 7 | [when-it-breaks](https://github.com/arfin-parween/when-it-breaks) | Error handling nobody tested. Breaks your CLI or job 14 realistic ways and fixes it until every failure says what happened and what to do. |
 | 8 | [logs-at-3am](https://github.com/arfin-parween/logs-at-3am) | Logs nobody can use during an incident. Writes the on-call questions first, then fixes the logging until one grep-able line answers each, with no secrets logged. |
 | 9 | [form-sense](https://github.com/arfin-parween/form-sense) | Forms that reject real people. Runs your validators against 79 names, emails, phones, postcodes and passwords people really type, and fixes them until nobody is turned away. |
-| 10 | *coming soon* | |
+| 10 | [breaking-news](https://github.com/arfin-parween/breaking-news) | Release notes written from commit messages. Diffs the code between versions, finds every breaking change, and fixes the notes and the version until each one is named. |
+| 11 | *coming soon* | |
 
 ## Install a skill
 
