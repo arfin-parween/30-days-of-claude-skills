@@ -15,7 +15,8 @@ One new [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-sk
 | 9 | [form-sense](https://github.com/arfin-parween/form-sense) | Forms that reject real people. Runs your validators against 79 names, emails, phones, postcodes and passwords people really type, and fixes them until nobody is turned away. |
 | 10 | [breaking-news](https://github.com/arfin-parween/breaking-news) | Release notes written from commit messages. Diffs the code between versions, finds every breaking change, and fixes the notes and the version until each one is named. |
 | 11 | [ten-rows](https://github.com/arfin-parween/ten-rows) | Code that's fast on ten rows. Runs it at growing data sizes, measures queries and time, and fixes N+1 queries and quadratic loops with identical output. |
-| 12 | *coming soon* | |
+| 12 | [green-once](https://github.com/arfin-parween/green-once) | Tests that pass once and fail at random. Runs the suite many times, one change at a time, finds why each test flakes, and fixes the cause instead of adding retries. |
+| 13 | *coming soon* | |
 
 ## Install a skill
 
