@@ -11,7 +11,8 @@ One new [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-sk
 | 5 | [works-in-my-timezone](https://github.com/arfin-parween/works-in-my-timezone) | Date bugs your own zone hides. Runs your tests in 8 time zones at risky clock times and fixes the code until every run passes. |
 | 6 | [worth-the-weight](https://github.com/arfin-parween/worth-the-weight) | Dependencies added for one function. Weighs each against what the code uses, replaces the ones not worth it, and proves with tests nothing changed. |
 | 7 | [when-it-breaks](https://github.com/arfin-parween/when-it-breaks) | Error handling nobody tested. Breaks your CLI or job 14 realistic ways and fixes it until every failure says what happened and what to do. |
-| 8 | *coming soon* | |
+| 8 | [logs-at-3am](https://github.com/arfin-parween/logs-at-3am) | Logs nobody can use during an incident. Writes the on-call questions first, then fixes the logging until one grep-able line answers each, with no secrets logged. |
+| 9 | *coming soon* | |
 
 ## Install a skill
 
