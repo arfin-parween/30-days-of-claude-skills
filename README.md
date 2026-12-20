@@ -25,7 +25,8 @@ One new [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-sk
 | 19 | [every-deploy](https://github.com/arfin-parween/every-deploy) | Servers and workers that cut off requests and leave work half done on every deploy. Sends SIGTERM in the middle of real traffic, counts the damage, and proves a clean shutdown after the fix. |
 | 20 | [stay-put](https://github.com/arfin-parween/stay-put) | Pages that jump while they load (layout shift). Loads the page in headless Chrome on a slow network at phone and desktop size, names the cause of every shift, and proves CLS 0 after the fix. |
 | 21 | [one-slow-call](https://github.com/arfin-parween/one-slow-call) | One slow or dead dependency that takes the whole app down. Makes it hang under real traffic, measures every endpoint including the ones that never call it, and proves the rest stays up after the fix. |
-| 22 | *coming soon* | |
+| 22 | [longer-in-german](https://github.com/arfin-parween/longer-in-german) | UIs that break once they're translated. Renders the page in a pseudo-locale and real translations at phone and desktop size, lists every clipped, truncated, spilling or overlapping label plus untranslated strings and glued sentences, and proves 0 after the fix. |
+| 23 | *coming soon* | |
 
 ## Install a skill
 
