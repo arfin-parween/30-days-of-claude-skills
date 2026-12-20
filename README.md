@@ -18,7 +18,8 @@ One new [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-sk
 | 12 | [green-once](https://github.com/arfin-parween/green-once) | Tests that pass once and fail at random. Runs the suite many times, one change at a time, finds why each test flakes, and fixes the cause instead of adding retries. |
 | 13 | [eyes-closed](https://github.com/arfin-parween/eyes-closed) | Pages that only work with eyes and a mouse. Prints what a screen reader says at each Tab stop, walks a real task to where it gets stuck, and fixes it with native HTML. |
 | 14 | [thirty-chars](https://github.com/arfin-parween/thirty-chars) | Regexes that hang on one bad input (ReDoS). Times every regex on attack strings built from its structure, rewrites the dangerous ones, and proves the fix matches the same inputs. |
-| 15 | *coming soon* | |
+| 15 | [at-once](https://github.com/arfin-parween/at-once) | Endpoints that break when requests arrive together (race conditions). Fires the same request many times at the same instant, fixes the race in the database, and proves it holds across several server instances. |
+| 16 | *coming soon* | |
 
 ## Install a skill
 
