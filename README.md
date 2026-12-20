@@ -19,7 +19,8 @@ One new [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-sk
 | 13 | [eyes-closed](https://github.com/arfin-parween/eyes-closed) | Pages that only work with eyes and a mouse. Prints what a screen reader says at each Tab stop, walks a real task to where it gets stuck, and fixes it with native HTML. |
 | 14 | [thirty-chars](https://github.com/arfin-parween/thirty-chars) | Regexes that hang on one bad input (ReDoS). Times every regex on attack strings built from its structure, rewrites the dangerous ones, and proves the fix matches the same inputs. |
 | 15 | [at-once](https://github.com/arfin-parween/at-once) | Endpoints that break when requests arrive together (race conditions). Fires the same request many times at the same instant, fixes the race in the database, and proves it holds across several server instances. |
-| 16 | *coming soon* | |
+| 16 | [slow-leak](https://github.com/arfin-parween/slow-leak) | Memory that grows with every request until the worker gets OOMKilled. Runs the server under thousands of requests, names the containers that keep growing, and proves memory stays flat after the fix. |
+| 17 | *coming soon* | |
 
 ## Install a skill
 
