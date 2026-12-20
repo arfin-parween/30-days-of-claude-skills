@@ -22,7 +22,8 @@ One new [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-sk
 | 16 | [slow-leak](https://github.com/arfin-parween/slow-leak) | Memory that grows with every request until the worker gets OOMKilled. Runs the server under thousands of requests, names the containers that keep growing, and proves memory stays flat after the fix. |
 | 17 | [every-row](https://github.com/arfin-parween/every-row) | Paginated APIs and exports that skip or repeat rows when data changes between pages. Walks every page while rows are added and deleted, and proves every row comes back exactly once after the fix. |
 | 18 | [charged-twice](https://github.com/arfin-parween/charged-twice) | Retries that charge, book or email twice when a response gets lost. Runs requests through a proxy that drops responses after the server did the work, and proves each operation happens exactly once after the fix. |
-| 19 | *coming soon* | |
+| 19 | [every-deploy](https://github.com/arfin-parween/every-deploy) | Servers and workers that cut off requests and leave work half done on every deploy. Sends SIGTERM in the middle of real traffic, counts the damage, and proves a clean shutdown after the fix. |
+| 20 | *coming soon* | |
 
 ## Install a skill
 
