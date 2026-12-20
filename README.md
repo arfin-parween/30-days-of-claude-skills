@@ -20,7 +20,8 @@ One new [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-sk
 | 14 | [thirty-chars](https://github.com/arfin-parween/thirty-chars) | Regexes that hang on one bad input (ReDoS). Times every regex on attack strings built from its structure, rewrites the dangerous ones, and proves the fix matches the same inputs. |
 | 15 | [at-once](https://github.com/arfin-parween/at-once) | Endpoints that break when requests arrive together (race conditions). Fires the same request many times at the same instant, fixes the race in the database, and proves it holds across several server instances. |
 | 16 | [slow-leak](https://github.com/arfin-parween/slow-leak) | Memory that grows with every request until the worker gets OOMKilled. Runs the server under thousands of requests, names the containers that keep growing, and proves memory stays flat after the fix. |
-| 17 | *coming soon* | |
+| 17 | [every-row](https://github.com/arfin-parween/every-row) | Paginated APIs and exports that skip or repeat rows when data changes between pages. Walks every page while rows are added and deleted, and proves every row comes back exactly once after the fix. |
+| 18 | *coming soon* | |
 
 ## Install a skill
 
