@@ -21,7 +21,8 @@ One new [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-sk
 | 15 | [at-once](https://github.com/arfin-parween/at-once) | Endpoints that break when requests arrive together (race conditions). Fires the same request many times at the same instant, fixes the race in the database, and proves it holds across several server instances. |
 | 16 | [slow-leak](https://github.com/arfin-parween/slow-leak) | Memory that grows with every request until the worker gets OOMKilled. Runs the server under thousands of requests, names the containers that keep growing, and proves memory stays flat after the fix. |
 | 17 | [every-row](https://github.com/arfin-parween/every-row) | Paginated APIs and exports that skip or repeat rows when data changes between pages. Walks every page while rows are added and deleted, and proves every row comes back exactly once after the fix. |
-| 18 | *coming soon* | |
+| 18 | [charged-twice](https://github.com/arfin-parween/charged-twice) | Retries that charge, book or email twice when a response gets lost. Runs requests through a proxy that drops responses after the server did the work, and proves each operation happens exactly once after the fix. |
+| 19 | *coming soon* | |
 
 ## Install a skill
 
