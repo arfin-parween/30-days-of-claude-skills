@@ -33,7 +33,7 @@ One new [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-sk
 | 27 | [not-yours](https://github.com/arfin-parween/not-yours) | APIs that check you're logged in but not that the thing is yours. Replays one user's requests as another user, checks what really leaked or changed, and proves everyone but the owner is refused after the fix. |
 | 28 | [never-restored](https://github.com/arfin-parween/never-restored) | Backups that say "ok" every night and can't be restored. Backs up while the app is busy, restores and compares, breaks the source to see if anyone would notice, and proves complete restores and loud failures after the fix. |
 | 29 | [last-save-wins](https://github.com/arfin-parween/last-save-wins) | Edits that vanish when two people have the same form open. Lets two people edit the same record in every way that matters, lists each change lost while both saw "Saved", and proves none are after the fix. |
-| 30 | *coming soon* | |
+| 30 | [own-medicine](https://github.com/arfin-parween/own-medicine) | Skills whose own files aren't true any more. Runs every documented command and README demo, asks Claude real questions to see if the skill opens, and found something to fix in 10 of the other 29. |
 
 ## Install a skill
 
