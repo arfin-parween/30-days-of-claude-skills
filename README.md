@@ -29,7 +29,8 @@ One new [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-sk
 | 23 | [hundred-misses](https://github.com/arfin-parween/hundred-misses) | Caches that send a crowd to the database every time an entry expires (cache stampede). Runs steady traffic from a cold start, counts backend calls that duplicate one already in flight, and proves one call per key per refresh after the fix. |
 | 24 | [excel-ate-it](https://github.com/arfin-parween/excel-ate-it) | Correct CSV exports that Excel damages when someone opens them: lost zeros, IDs as 4.5E+15, sizes turned into dates, notes that run as formulas. Checks every cell against real Excel's rules and proves 0 damaged after the fix. |
 | 25 | [mid-rollout](https://github.com/arfin-parween/mid-rollout) | Deploys that break while the old and new version share one database, or after a rollback. Runs both versions side by side through migration, overlap and rollback, counts failed requests and silently wrong data, and proves 0 after the fix. |
-| 26 | *coming soon* | |
+| 26 | [half-written](https://github.com/arfin-parween/half-written) | Programs that lose or double data when they're killed while saving. Kills yours dozens of times as its files change, checks what's left, runs it again, and proves every kill ends in a good state after the fix. |
+| 27 | *coming soon* | |
 
 ## Install a skill
 
