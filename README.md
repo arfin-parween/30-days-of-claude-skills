@@ -32,7 +32,8 @@ One new [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-sk
 | 26 | [half-written](https://github.com/arfin-parween/half-written) | Programs that lose or double data when they're killed while saving. Kills yours dozens of times as its files change, checks what's left, runs it again, and proves every kill ends in a good state after the fix. |
 | 27 | [not-yours](https://github.com/arfin-parween/not-yours) | APIs that check you're logged in but not that the thing is yours. Replays one user's requests as another user, checks what really leaked or changed, and proves everyone but the owner is refused after the fix. |
 | 28 | [never-restored](https://github.com/arfin-parween/never-restored) | Backups that say "ok" every night and can't be restored. Backs up while the app is busy, restores and compares, breaks the source to see if anyone would notice, and proves complete restores and loud failures after the fix. |
-| 29 | *coming soon* | |
+| 29 | [last-save-wins](https://github.com/arfin-parween/last-save-wins) | Edits that vanish when two people have the same form open. Lets two people edit the same record in every way that matters, lists each change lost while both saw "Saved", and proves none are after the fix. |
+| 30 | *coming soon* | |
 
 ## Install a skill
 
