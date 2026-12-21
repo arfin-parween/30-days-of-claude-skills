@@ -31,7 +31,8 @@ One new [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-sk
 | 25 | [mid-rollout](https://github.com/arfin-parween/mid-rollout) | Deploys that break while the old and new version share one database, or after a rollback. Runs both versions side by side through migration, overlap and rollback, counts failed requests and silently wrong data, and proves 0 after the fix. |
 | 26 | [half-written](https://github.com/arfin-parween/half-written) | Programs that lose or double data when they're killed while saving. Kills yours dozens of times as its files change, checks what's left, runs it again, and proves every kill ends in a good state after the fix. |
 | 27 | [not-yours](https://github.com/arfin-parween/not-yours) | APIs that check you're logged in but not that the thing is yours. Replays one user's requests as another user, checks what really leaked or changed, and proves everyone but the owner is refused after the fix. |
-| 28 | *coming soon* | |
+| 28 | [never-restored](https://github.com/arfin-parween/never-restored) | Backups that say "ok" every night and can't be restored. Backs up while the app is busy, restores and compares, breaks the source to see if anyone would notice, and proves complete restores and loud failures after the fix. |
+| 29 | *coming soon* | |
 
 ## Install a skill
 
