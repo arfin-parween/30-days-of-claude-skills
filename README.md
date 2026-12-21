@@ -26,7 +26,8 @@ One new [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-sk
 | 20 | [stay-put](https://github.com/arfin-parween/stay-put) | Pages that jump while they load (layout shift). Loads the page in headless Chrome on a slow network at phone and desktop size, names the cause of every shift, and proves CLS 0 after the fix. |
 | 21 | [one-slow-call](https://github.com/arfin-parween/one-slow-call) | One slow or dead dependency that takes the whole app down. Makes it hang under real traffic, measures every endpoint including the ones that never call it, and proves the rest stays up after the fix. |
 | 22 | [longer-in-german](https://github.com/arfin-parween/longer-in-german) | UIs that break once they're translated. Renders the page in a pseudo-locale and real translations at phone and desktop size, lists every clipped, truncated, spilling or overlapping label plus untranslated strings and glued sentences, and proves 0 after the fix. |
-| 23 | *coming soon* | |
+| 23 | [hundred-misses](https://github.com/arfin-parween/hundred-misses) | Caches that send a crowd to the database every time an entry expires (cache stampede). Runs steady traffic from a cold start, counts backend calls that duplicate one already in flight, and proves one call per key per refresh after the fix. |
+| 24 | *coming soon* | |
 
 ## Install a skill
 
